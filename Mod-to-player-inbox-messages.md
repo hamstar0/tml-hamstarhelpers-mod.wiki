@@ -1,10 +1,16 @@
 # How to post "inbox" messages from your mod to the player (in game)
 
+Simply call `InboxMessages.SetMessage(...)` at any point in your mod's initialization (Mod.Load, ModWorld.Initialize, ModPlayer.OnEnterWorld, any Promise point, etc.).
+
 **Definition:**
 https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Messages/InboxMessages.cs#L19
 
 ```cs
-public static void SetMessage( string which, string msg, bool forceUnread, Action<bool> onRun=null )
+public class InboxMessages {
+	...
+	public static void SetMessage( string which, string msg, bool forceUnread, Action<bool> onRun=null ) ...
+	...
+}
 ```
 
 
