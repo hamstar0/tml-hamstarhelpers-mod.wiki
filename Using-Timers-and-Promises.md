@@ -1,3 +1,49 @@
-How to use timers and 'promises' to run code when and where you want it (without a spaghetti mess)
+# How to use timers and 'promises' to run code when and where you want it (without a spaghetti mess)
 
-Coming soon!
+### Timers
+
+To use timers, you'll largely just be calling `Timers.SetTimer(...)` (return `false` from the `action` parameter to prevent looping). Ticks are in units of 1/60 second.
+
+**Definition:**
+https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Timers/Timers.cs#L40
+
+```cs
+public class Timers {
+	...
+	public static void SetTimer( string name, int tickDuration, Func<bool> action ) ...
+	...
+}
+```
+
+
+**Example code:**
+This adds a failsafe against excessive inputs while attempting to scroll through an interface in this mod ([Extensible Inventory](https://github.com/hamstar0/tml-extensibleinventory-mod/blob/13b74b3631adf10dbb95f74da5a2537c051d45dc/Inventory/InventoryBook_UI.cs#L9)):
+
+```cs
+partial class InventoryBook {
+	...
+	public bool ScrollPageUp( Player player ) {
+		...
+		if( Timers.GetTimerTickDuration("ExtensibleInventoryPageScroll") > 0 ) {
+			return false;
+		}
+		
+		...
+
+		Timers.SetTimer( "ExtensibleInventoryPageScroll", 10, () => {
+			return false;
+		} );
+
+		return true;
+	}
+	...
+}
+```
+
+
+### Promises
+
+Promises allow you to run code within a context, awaiting the onset of said context if needed (otherwise, the code will run immediately). Pre-defined contexts include:
+* [Post mod load](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L7) - Equivalent to running code inside a [Mod.PostAddRecipes](http://blushiemagic.github.io/tModLoader/html/class_terraria_1_1_mod_loader_1_1_mod.html#aa4117ae9725d19222ce13de255ca3034) override (currently).
+* [Post mod unload](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L19) - Equivalent to running code inside a [Mod.Unload](http://blushiemagic.github.io/tModLoader/html/class_terraria_1_1_mod_loader_1_1_mod.html#af95f63f91b0a1d257d56ac059bbd7854) override.
+* [World load once](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L30), [world load each](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L105), [post-world load once](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L42) and [each](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L116) - Runs code when a world has 'loaded' (meaning it's able to have players running around in it).
