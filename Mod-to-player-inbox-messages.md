@@ -3,6 +3,11 @@
 **Definition:**
 https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Messages/InboxMessages.cs#L19
 
+```cs
+public static void SetMessage( string which, string msg, bool forceUnread, Action<bool> onRun=null )
+```
+
+
 **Example code:**
 ```cs
 partial class BetterPaintMod : Mod {
