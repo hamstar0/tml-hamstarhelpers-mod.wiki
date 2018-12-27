@@ -5,7 +5,7 @@ Welcome to the Mod Helpers wiki! Visit the [thread](https://forums.terraria.org/
     1. [Enabling mod recommendations, issue reports, in-game config editing with your mod](https://forums.terraria.org/index.php?threads/mod-helpers.63670/#modders)
     1. Posting "inbox" messages from your mod to the player, in-game
     1. Using timers and 'promises' to run code when and where you want it (without a spaghetti mess)
-    1. Using Entity Groups to query lists of items, NPCs, and projectiles
+    1. Using Entity Groups to query lists of items, NPCs, and projectiles by common characteristics
 1. ### **Intermediate tutorials**
     1. Adding a config file to your mod
     1. Adding a Mod.Call API to your mod: Made simple
