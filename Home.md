@@ -1,4 +1,4 @@
-Welcome to the Mod Helpers wiki! Visit the [thread](https://forums.terraria.org/index.php?threads/mod-helpers.63670/) or [mod wiki](https://terrariamods.gamepedia.com/Mod_Helpers) pages for basic information. This space will be used for more specific guides and tutorials.
+Welcome to the Mod Helpers wiki! Visit the [thread](https://forums.terraria.org/index.php?threads/mod-helpers.63670/) or [mod wiki](https://terrariamods.gamepedia.com/Mod_Helpers) pages for basic information. This space will be used for more specific guides and tutorials (discussion [thread](https://forums.terraria.org/index.php?threads/mod-helpers-tutorials.75046/)).
 
 # Table of Content:
 1. ### **Basic tutorials**
