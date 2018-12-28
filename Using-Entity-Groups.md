@@ -1,6 +1,6 @@
 # How to use Entity Groups to query lists of items, NPCs, and projectiles by common characteristics
 
-**Definition:**
+**API:**
 https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_API.cs
 
 Current entity group definitions:
