@@ -16,7 +16,6 @@ public class Timers {
 }
 ```
 
-
 **Example code:**
 This adds a failsafe against excessive inputs while attempting to scroll through an interface in this mod ([Extensible Inventory](https://github.com/hamstar0/tml-extensibleinventory-mod/blob/13b74b3631adf10dbb95f74da5a2537c051d45dc/Inventory/InventoryBook_UI.cs#L9)):
 
@@ -53,3 +52,45 @@ Promises allow you to run code within a context, awaiting the onset of said cont
 * [Post-world unload once](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L66), [post-world unload each](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L138) - Equivalent to running code when the main menu becomes active, but *after* a world has been active/loaded.
 * [World-in-play once](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L78), [each](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L149) - Called when a player is actually in the game and is synchronized.
 * [Safe world load once](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L90), [each](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L160) - Called 2 seconds after a world is 'in play' (see above), to ensure certain loading processes properly complete (e.g. time of day).
+
+
+**Custom Promises:**
+If you want to use promises with your own code, you'll be using [Promises.AddValidatedPromise](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/62cd17e29a1762cb4a8c6ac196cbb1c1637775e9/Services/Promises/Promises_CustomAPI.cs#L47) and [Promises.TriggerValidatedPromise](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/62cd17e29a1762cb4a8c6ac196cbb1c1637775e9/Services/Promises/Promises_CustomAPI.cs#L81), as seen below.
+
+
+**Example code:**
+```cs
+class PlayerPromiseArguments : PromiseArguments {
+	public int Who;
+}
+
+class ModHelpersPlayer : ModPlayer {
+	internal readonly static object MyValidatorKey;
+	internal readonly static PromiseValidator LoadValidator;
+	internal readonly static PromiseValidator SaveValidator;
+	
+	static ModHelpersPlayer() {
+		ModHelpersPlayer.MyValidatorKey = new object();
+		ModHelpersPlayer.LoadValidator = new PromiseValidator( ModHelpersPlayer.MyValidatorKey );
+		ModHelpersPlayer.SaveValidator = new PromiseValidator( ModHelpersPlayer.MyValidatorKey );
+	}
+	
+	...
+	
+	public override void Load( TagCompound tags ) {
+		...
+		Promises.TriggerValidatedPromise( ModHelpersPlayer.LoadValidator, ModHelpersPlayer.MyValidatorKey, args );
+		...
+	}
+
+	
+	public override void OnEnterWorld( Player player ) {
+		Promises.AddValidatedPromise<PlayerPromiseArguments>( ModHelpersPlayer.LoadValidator, ( args ) => {
+			...
+			return false;
+		} );
+		...
+	}
+}
+
+```
