@@ -4,12 +4,12 @@
 https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_API.cs
 
 Current entity group definitions:
-* https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Accessories.cs
-* https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Equipment.cs
-* https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Misc.cs
-* https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Placeables.cs
-* https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Weapons.cs
-* https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_NPCs.cs
+* [Items: Accessories](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Accessories.cs)
+* [Items: Equipment](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Equipment.cs)
+* [Items: Misc](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Misc.cs)
+* [Items: Placeables](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Placeables.cs)
+* [Items: Weapons](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Weapons.cs)
+* [NPCs: General](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_NPCs.cs)
 
 ```cs
 public partial class EntityGroups {
@@ -24,7 +24,7 @@ public partial class EntityGroups {
 }
 ```
 
-
+ 
 **Example code:**
 This displays finds all item groups for a given type of item, and performs an action with each of them ([Nihilism](https://github.com/hamstar0/tml-nihilism-mod/blob/d5597c0c6919a0ed5a4444074543ca5887cc56e7/Data/FiltersAccess_Getters.cs#L10)):
 
