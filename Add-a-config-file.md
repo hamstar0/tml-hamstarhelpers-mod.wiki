@@ -1,6 +1,6 @@
 # How to add a config file to your mod
 
-Relevant elements:
+### Relevant elements:
 1. [JsonConfig](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/ca4a08f1ac51fd28805b7c5e02e60370e9c5e777/Components/Config/JsonConfig.cs#L9) class.
 1. [ConfigurationDataBase](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/d5161baddd0399faeaa461b7333f7de934c585c7/Components/Config/ConfigurationDataBase.cs#L5) class.
 1. [PacketProtocolRequestToServer](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/5c92b415844b602af9d89044dbac0471ea5eabae/Components/Network/Interfaces.cs#L104) class.
