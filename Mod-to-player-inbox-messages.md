@@ -15,7 +15,7 @@ public class InboxMessages {
 
 
 **Example code:**
-This displays 5 one-time-read inbox messages describing the basics of using the mod ([Better Paint](https://github.com/hamstar0/tml-betterpaint-mod/blob/master/BetterPaintMod.cs#L50)), and 1 additional message to give a contextual warning about mod use:
+This displays 5 one-time-read inbox messages describing the basics of using the mod (from [Better Paint](https://github.com/hamstar0/tml-betterpaint-mod/blob/master/BetterPaintMod.cs#L50)), and 1 additional message to give a contextual warning about mod use:
 
 ```cs
 partial class BetterPaintMod : Mod {
