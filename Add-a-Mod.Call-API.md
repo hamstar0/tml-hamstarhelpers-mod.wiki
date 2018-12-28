@@ -38,7 +38,7 @@ public static partial class MyModAPI {
 		MyModMod.Instance.ConfigJson.SaveFile();
 	}
 
-	public static void DoAnApiThing() {
+	public static void MyCustomApiMethod() {
 		...
 	}
 }
