@@ -41,7 +41,7 @@ partial class InventoryBook {
 ```
 
 
-
+ 
 ## Promises
 
 Promises allow you to run code within a context, awaiting the onset of said context if needed (otherwise, the code will run immediately). Pre-defined contexts include:
@@ -53,11 +53,12 @@ Promises allow you to run code within a context, awaiting the onset of said cont
 * [World-in-play once](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L78), [each](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L149) - Called when a player is actually in the game and is synchronized.
 * [Safe world load once](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L90), [each](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L160) - Called 2 seconds after a world is 'in play' (see above), to ensure certain loading processes properly complete (e.g. time of day).
 
+ 
+### Custom Promises:
 
-**Custom Promises:**
 If you want to use promises with your own code, you'll be using [Promises.AddValidatedPromise](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/62cd17e29a1762cb4a8c6ac196cbb1c1637775e9/Services/Promises/Promises_CustomAPI.cs#L47) and [Promises.TriggerValidatedPromise](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/62cd17e29a1762cb4a8c6ac196cbb1c1637775e9/Services/Promises/Promises_CustomAPI.cs#L81), as seen below.
 
-
+ 
 **Example code:**
 ```cs
 class PlayerPromiseArguments : PromiseArguments {
