@@ -27,7 +27,7 @@ public partial class EntityGroups {
 
  
 **Example code:**
-This displays finds all item groups for a given type of item, and performs an action with each of them ([Nihilism](https://github.com/hamstar0/tml-nihilism-mod/blob/d5597c0c6919a0ed5a4444074543ca5887cc56e7/Data/FiltersAccess_Getters.cs#L10)):
+This displays finds all item groups for a given type of item, and performs an action with each of them (from [Nihilism](https://github.com/hamstar0/tml-nihilism-mod/blob/d5597c0c6919a0ed5a4444074543ca5887cc56e7/Data/FiltersAccess_Getters.cs#L10)):
 
 ```cs
 partial class NihilismFilterAccess {
