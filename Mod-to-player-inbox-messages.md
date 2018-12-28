@@ -1,6 +1,6 @@
 # How to post "inbox" messages from your mod to the player (in game)
 
-Simply call `InboxMessages.SetMessage(...)` at any appropriate initialization point in your mod ([Mod.Load](http://blushiemagic.github.io/tModLoader/html/class_terraria_1_1_mod_loader_1_1_mod.html#afbcbdc176a60f3da809842f683ff2e75), [ModWorld.Initialize](http://blushiemagic.github.io/tModLoader/html/class_terraria_1_1_mod_loader_1_1_mod_world.html#adeaf03c2c6361b70d0c0eabca94641d7), [ModPlayer.OnEnterWorld](http://blushiemagic.github.io/tModLoader/html/class_terraria_1_1_mod_loader_1_1_mod_player.html#a6c573a92f3a8df8f393ca26492d7eb3b), any [Promise](https://github.com/hamstar0/tml-hamstarhelpers-mod/tree/master/Services/Promises) point, etc.).
+Simply call `InboxMessages.SetMessage(...)` at any appropriate initialization point in your mod ([Mod.Load](http://blushiemagic.github.io/tModLoader/html/class_terraria_1_1_mod_loader_1_1_mod.html#afbcbdc176a60f3da809842f683ff2e75), [ModWorld.Initialize](http://blushiemagic.github.io/tModLoader/html/class_terraria_1_1_mod_loader_1_1_mod_world.html#adeaf03c2c6361b70d0c0eabca94641d7), [ModPlayer.OnEnterWorld](http://blushiemagic.github.io/tModLoader/html/class_terraria_1_1_mod_loader_1_1_mod_player.html#a6c573a92f3a8df8f393ca26492d7eb3b), any relevant [Promise](https://github.com/hamstar0/tml-hamstarhelpers-mod/wiki/Using-Timers-and-Promises) point, etc.).
 
 **Definition:**
 https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Messages/InboxMessages.cs#L19
