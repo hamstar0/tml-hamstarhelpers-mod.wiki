@@ -17,7 +17,7 @@ public class Timers {
 ```
 
 **Example code:**
-This adds a failsafe against excessive inputs while attempting to scroll through an interface in this mod ([Extensible Inventory](https://github.com/hamstar0/tml-extensibleinventory-mod/blob/13b74b3631adf10dbb95f74da5a2537c051d45dc/Inventory/InventoryBook_UI.cs#L9)):
+This adds a failsafe against excessive inputs while attempting to scroll through an interface in this mod (from [Extensible Inventory](https://github.com/hamstar0/tml-extensibleinventory-mod/blob/13b74b3631adf10dbb95f74da5a2537c051d45dc/Inventory/InventoryBook_UI.cs#L9)):
 
 ```cs
 partial class InventoryBook {
