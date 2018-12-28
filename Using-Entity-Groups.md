@@ -11,7 +11,7 @@ Current entity group definitions:
 * [Items: Weapons](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_Items_Weapons.cs)
 * [NPCs: General](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/EntityGroups/EntityGroups_Defs_NPCs.cs)
 
-These data sets provide the groups (by name) with their sets of items (by `type`), and items (by `type`) with each group (by name) they belong to.
+These data sets provide the groups (by name) with their sets of items (by `type`), and items (by `type`) with each group (by name) they belong to:
 ```cs
 public partial class EntityGroups {
 	...
