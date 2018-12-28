@@ -1,6 +1,7 @@
 # How to use timers and 'promises' to run code when and where you want it (without a spaghetti mess)
 
-### Timers
+
+## Timers
 
 To use timers, you'll largely just be calling `Timers.SetTimer(...)` (return `false` from the `action` parameter to prevent looping). Ticks are in units of 1/60 second.
 
@@ -41,7 +42,8 @@ partial class InventoryBook {
 ```
 
 
-### Promises
+
+## Promises
 
 Promises allow you to run code within a context, awaiting the onset of said context if needed (otherwise, the code will run immediately). Pre-defined contexts include:
 * [Post mod load](https://github.com/hamstar0/tml-hamstarhelpers-mod/blob/master/Services/Promises/Promises_ContextAPI.cs#L7) - Equivalent to running code inside a [Mod.PostAddRecipes](http://blushiemagic.github.io/tModLoader/html/class_terraria_1_1_mod_loader_1_1_mod.html#aa4117ae9725d19222ce13de255ca3034) override (currently).
