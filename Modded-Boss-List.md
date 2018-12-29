@@ -128,6 +128,7 @@ BossData.DukeFishron = BossData.AppendBoss( "Vanilla", "Duke Fishron" );
  BossData.AppendBoss( "CalamityMod", "Ravagers" );
 BossData.DukeFishron = BossData.AppendBoss( "Vanilla", "Lunatic Cultist" );
 BossData.MoonLord = BossData.AppendBoss( "Vanilla", "Moon Lord's Core" );  //MoonLordHead?
+ BossData.AppendBoss( "Terraria Ultra Apocalypse", Ultra Eye of Cthulhu );
  BossData.AppendBoss( "SacredTools", "Abaddon, the Emissary of Nightmares" );
  BossData.AppendBoss( "TrueEater", "The Void Marshall" );
  BossData.AppendBoss( "EpicnessMod", "Dark Nebula" );
@@ -142,6 +143,7 @@ BossData.MoonLord = BossData.AppendBoss( "Vanilla", "Moon Lord's Core" );  //Moo
  BossData.AppendBoss( "Tremor", "The Dark Emperor" );
  BossData.AppendBoss( "Epicness", "Corruptor of Worlds" );
  BossData.AppendBoss( "CalamityMod", "Profaned Guardians" );
+ BossData.AppendBoss( "Terraria Ultra Apocalypse", Apocalypse Moon );
  BossData.AppendBoss( "BlueMagic", "The Abomination (Rematch)" );
  BossData.AppendBoss( "Tremor", "Brutallisk" );
  BossData.AppendBoss( "Tremor", "Space Whale" );
@@ -156,6 +158,8 @@ BossData.MoonLord = BossData.AppendBoss( "Vanilla", "Moon Lord's Core" );  //Moo
  BossData.AppendBoss( "CalamityMod", "Polterghast" );
  BossData.AppendBoss( "BlueMagic", "Spirit of Purity" );
  BossData.AppendBoss( "CalamityMod", "The Devourer of Gods" );
+ BossData.AppendBoss( "Terraria Ultra Apocalypse", "Eye of Azathoth" );
+ BossData.AppendBoss( "Terraria Ultra Apocalypse", "Ultra Eater of the World" );
  BossData.AppendBoss( "CalamityMod", "Bumblebirb" );
  BossData.AppendBoss( "CalamityMod", "Yharon The Jungle Dragon" );
  BossData.AppendBoss( "JoostMod", "Gilgamesh" );
