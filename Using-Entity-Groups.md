@@ -34,7 +34,7 @@ partial class NihilismFilterAccess {
 	internal bool IsItemBlacklisted( Item item ) {
 		...
 		if( EntityGroups.GroupsPerItem.ContainsKey( item.type ) ) {
-			foreach( string grp_name in EntityGroups.GroupsPerItem[item.type] ) {
+			foreach( string grpName in EntityGroups.GroupsPerItem[item.type] ) {
 				...
 			}
 		}
