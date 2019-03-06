@@ -11,7 +11,7 @@ class MyMod : Mod {
 	public static MyMod Instance { get; private set; }
 
 	public JsonConfig<MyModConfigData> ConfigJson { get; private set; }
-	public MyModConfigData Config { get { return this.ConfigJson.Data; } }
+	public MyModConfigData Config => this.ConfigJson.Data;
 	
 	public MyMod() {
 		this.ConfigJson = new JsonConfig<MyModConfigData>(
@@ -55,7 +55,7 @@ class MyPlayer : ModPlayer {
 class ModSettingsProtocol : PacketProtocolRequestToServer {
 	public MyModConfigData ModSettings;
 
-	protected ModSettingsProtocol( PacketProtocolDataConstructorLock ctorLock ) : base( ctorLock ) { }
+	private ModSettingsProtocol() { }
 
 	protected override void InitializeServerSendData( int who ) {
 		this.ModSettings = MyMod.Instance.Config;
