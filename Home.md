@@ -1,4 +1,6 @@
-Welcome to the Mod Helpers wiki! Visit the [thread](https://forums.terraria.org/index.php?threads/mod-helpers.63670/) or [mod wiki](https://terrariamods.gamepedia.com/Mod_Helpers) pages for basic information. This space will be used for more specific guides and tutorials (discussion [thread](https://forums.terraria.org/index.php?threads/mod-helpers-tutorials.75046/)).
+Welcome to the Mod Helpers wiki! Visit the [thread](https://forums.terraria.org/index.php?threads/mod-helpers.63670/) or [mod wiki](https://terrariamods.gamepedia.com/Mod_Helpers) pages for basic information. This space will be used for specific guides and tutorials (discussion [thread](https://forums.terraria.org/index.php?threads/mod-helpers-tutorials.75046/)).
+
+For full source code API documentation, visit: https://hamstar0.github.io/tml-hamstarhelpers-mod/
 
 # Table of Content:
 1. ### **Basic tutorials**
