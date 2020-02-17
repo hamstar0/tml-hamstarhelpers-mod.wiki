@@ -5,6 +5,7 @@ For full source code API documentation, visit: https://hamstar0.github.io/tml-ha
 # Table of Content:
 1. ### **Basic tutorials**
     1. [Enabling issue reports with your mod](https://forums.terraria.org/index.php?threads/mod-helpers.63670/#modders)
+    1. [Making PRs (Pull Requests) to others github repos](https://forums.terraria.org/index.php?threads/mod-helpers.63670/#modders)
     1. [Posting "inbox" messages](https://github.com/hamstar0/tml-hamstarhelpers-mod/wiki/Mod-to-player-inbox-messages) from your mod to the player, in-game
     1. [Using timers and "load hooks"](https://github.com/hamstar0/tml-hamstarhelpers-mod/wiki/Using-Timers-and-Promises) to run code when and where you want it (without a spaghetti mess)
     1. [Using Entity Groups](https://github.com/hamstar0/tml-hamstarhelpers-mod/wiki/Using-Entity-Groups) to query lists of items, NPCs, and projectiles by common characteristics
